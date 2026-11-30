@@ -1,0 +1,16 @@
+{
+  "name": "agentscope",
+  "version": "0.1.0",
+  "description": "See what your Claude Code agent is doing, live. A zero-config visual mission control for Claude Code sessions.",
+  "bin": { "agentscope": "server.js" },
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js --no-open"
+  },
+  "files": ["server.js", "lib", "public"],
+  "engines": { "node": ">=18" },
+  "keywords": ["claude", "claude-code", "ai", "agent", "visualizer", "dashboard", "observability"],
+  "repository": { "type": "git", "url": "git+https://github.com/VaishnuvT/agentscope.git" },
+  "license": "MIT"
+}
