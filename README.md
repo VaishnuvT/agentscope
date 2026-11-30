@@ -8,6 +8,38 @@ Claude Code shows its work as a wall of scrolling terminal text. Agentscope turn
 - **Zero dependencies.** One Node script. Nothing slows your agent down.
 - **Local only.** Binds to `127.0.0.1`. Your transcripts never leave your machine unless you export a replay.
 
+## Inside Claude: the Agentscope panel (recommended)
+
+A live, clickable panel that sits right beside the chat in Claude Code (terminal and desktop app):
+
+- **Now:** what Claude is doing this second, and what you asked.
+- **Buttons that steer Claude:** Stop · What are you doing? · Explain last step · Review my changes.
+- **Clickable plan:** click any unfinished step and Claude does it next.
+- **Fix buttons** on failed steps, **subagents** with their current step, and a **Files** tab (click a file to have Claude explain it).
+- A status row above the prompt box: `◉ Editing server.js · plan 3/6 · 2 subagents running`.
+
+### Install
+
+In a Claude Code terminal session, type:
+
+```
+/plugin install agentscope --marketplace VaishnuvT/agentscope
+```
+
+Answer `y` to add the marketplace, then press Enter to pick the user scope. Or from a shell:
+
+```bash
+claude plugin install agentscope --marketplace VaishnuvT/agentscope
+```
+
+In the desktop app: click **+** next to the prompt box → **Plugins** → **Add marketplace** → `VaishnuvT/agentscope` → **Add plugin**.
+
+The panel opens by itself in new sessions. Type `/scope` to reopen it. In the terminal it docks beside the chat when the window is at least 110 columns wide in fullscreen; otherwise it sits above the prompt.
+
+## Outside Claude: the web dashboard and replays
+
+The web dashboard shows every session on your computer and exports shareable replays.
+
 ## Setup (about 2 minutes)
 
 1. Install [Node.js](https://nodejs.org) 18 or newer. Check with `node -v`.

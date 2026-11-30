@@ -1,0 +1,5 @@
+{
+  "name": "agentscope",
+  "owner": { "name": "VaishnuvT" },
+  "plugins": [{ "name": "agentscope", "source": "./plugin" }]
+}

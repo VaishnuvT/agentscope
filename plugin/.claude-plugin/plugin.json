@@ -1,0 +1,8 @@
+{
+  "name": "agentscope",
+  "version": "0.1.0",
+  "description": "A live, clickable mission-control panel inside Claude Code: what Claude is doing now, its plan, subagents and files, with buttons to steer it.",
+  "author": { "name": "VaishnuvT" },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
