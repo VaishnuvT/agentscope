@@ -8,19 +8,34 @@ Claude Code shows its work as a wall of scrolling terminal text. Agentscope turn
 - **Zero dependencies.** One Node script. Nothing slows your agent down.
 - **Local only.** Binds to `127.0.0.1`. Your transcripts never leave your machine unless you export a replay.
 
-## Run it
+## Setup (about 2 minutes)
 
-Needs Node 18+.
+1. Install [Node.js](https://nodejs.org) 18 or newer. Check with `node -v`.
+2. Have Claude Code installed and used at least once on this computer. Agentscope reads the session history Claude Code saves locally; it doesn't connect to anything online.
+3. Run:
 
-```bash
-npx github:VaishnuvT/agentscope
-```
+   ```bash
+   npx github:VaishnuvT/agentscope
+   ```
 
-Or clone it and run `node server.js`.
+   Type `y` if npx asks to install it. Your browser opens `http://localhost:4317`.
 
-It opens `http://localhost:4317`. Start (or keep using) Claude Code in another window and watch it update.
+No account, no API key, no config file. Or clone the repo and run `node server.js`.
 
-Options: `--port 4318`, `--no-open`, `--claude-dir <path>` (defaults to `$CLAUDE_CONFIG_DIR` or `~/.claude`).
+## Using it
+
+1. Keep Agentscope running, and use Claude Code as normal in another window (terminal or desktop app).
+2. Pick a session in the left sidebar. A green dot means Claude is working on it right now.
+3. Read the page:
+   - **Top card:** what Claude is doing right now, and what you last asked.
+   - **Middle:** every step so far. Click a row to see the command, the edit, or the output.
+   - **Right side:** the plan checklist, the subagents, and the files touched.
+4. **Watch replay** plays a session back like a video. **Export replay** downloads it as one HTML file you can send to someone.
+5. Press Ctrl+C in the terminal to stop it.
+
+You only see sessions from your own computer. To show someone a session, export a replay and send the file.
+
+Options: `--port 4318` (if 4317 is in use), `--no-open`, `--claude-dir <path>` (defaults to `$CLAUDE_CONFIG_DIR` or `~/.claude`).
 
 ## What you see
 
